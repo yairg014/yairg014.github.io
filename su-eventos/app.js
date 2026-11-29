@@ -1,5 +1,5 @@
 // S&U Eventos: personaliza el espejo de bienvenida y arma el mensaje de WhatsApp.
-const NUMERO = "50433415663";
+const NUMERO = "50432694720";
 const EVENTOS = {
   "15": { espejo: "tus 15 años", mensaje: "mis 15 años", corto: "15 años" },
   boda: { espejo: "tu boda", mensaje: "mi boda", corto: "boda" },
