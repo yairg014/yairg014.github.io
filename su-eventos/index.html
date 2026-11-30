@@ -2,21 +2,21 @@
 <html lang="es-HN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>S&amp;U Eventos · Todo para tus eventos en Tegucigalpa</title>
-<meta name="description" content="Alquiler de mobiliario, decoración, banquetes, bocadillos, mesa de postres y cámara 360 para 15 años, bodas, cumpleaños, baby shower y eventos de empresa en Tegucigalpa. Cotiza por WhatsApp.">
+<meta name="description" content="Alquiler de mobiliario, decoración, banquetes, bocadillos, mesa de postres y cámara 360 para 15 años, bodas, cumpleaños, baby shower y eventos de empresa en Tegucigalpa. Crea tu evento y cotiza por WhatsApp.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#E7C3BE">
+<meta name="theme-color" content="#F3DFDA">
 <link rel="icon" type="image/png" href="img/icono-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_HN">
 <meta property="og:title" content="S&amp;U Eventos · Todo para tus eventos">
-<meta property="og:description" content="Mobiliario, decoración, banquetes, postres y cámara 360 en Tegucigalpa. Cotiza por WhatsApp.">
+<meta property="og:description" content="Mobiliario, decoración, banquetes, postres y cámara 360 en Tegucigalpa. Crea tu evento y cotiza por WhatsApp.">
 <meta property="og:image" content="https://yairg014.github.io/su-eventos/img/compartir.jpg">
 <meta property="og:url" content="https://yairg014.github.io/su-eventos/">
 <link rel="preload" href="fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/pinyon-script-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilos.css">
 <script type="application/ld+json">
 {
@@ -28,6 +28,7 @@
   "image": "https://yairg014.github.io/su-eventos/img/compartir.jpg",
   "logo": "https://yairg014.github.io/su-eventos/img/icono-192.png",
   "telephone": "+504 3269-4720",
+  "openingHours": "Mo-Su 07:00-23:00",
   "areaServed": { "@type": "City", "name": "Tegucigalpa" },
   "address": { "@type": "PostalAddress", "addressLocality": "Tegucigalpa", "addressCountry": "HN" },
   "sameAs": ["https://www.instagram.com/s_u_eventos_hn/"]
@@ -38,263 +39,356 @@
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <header class="barra">
-  <a class="marca" href="#inicio" aria-label="S&amp;U Eventos, inicio">
+  <a class="marca" href="#inicio">
     <img src="img/icono-192.png" alt="" width="40" height="40">
     <span>S&amp;U Eventos</span>
   </a>
-  <nav aria-label="Secciones">
+  <nav class="pestanas" aria-label="Secciones">
     <ul>
-      <li><a href="#galeria">Galería</a></li>
-      <li><a href="#lista">Servicios</a></li>
-      <li><a href="#preguntas">Preguntas</a></li>
+      <li><a href="#inicio" data-ir="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6.5 8 6.5V20h-5v-5h-6v5H4z"/></svg>Inicio</a></li>
+      <li><a href="#servicios" data-ir="servicios"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 16v4M16.5 18h4"/></svg>Servicios</a></li>
+      <li><a href="#galeria" data-ir="galeria"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 3.5 3 3-2.5 4.5 4"/></svg>Galería</a></li>
+      <li><a href="#crea-tu-evento" data-ir="crea-tu-evento" class="pestana-crea"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M8 3.5v4M16 3.5v4M4 10h16M12 13v5M9.5 15.5h5"/></svg><span class="corto">Crear</span><span class="largo">Crea tu evento</span><span class="contador" hidden></span></a></li>
+      <li><a href="#contacto" data-ir="contacto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H8.5z"/><path d="M9 9.5h6M9 12.5h4"/></svg>Contacto</a></li>
     </ul>
   </nav>
   <a class="ig" href="https://www.instagram.com/s_u_eventos_hn/" rel="noopener" target="_blank" aria-label="Instagram de S&amp;U Eventos (se abre en otra pestaña)">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" class="lleno"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>
   </a>
 </header>
 
+<noscript><p class="sin-js">Para crear tu evento aquí activa JavaScript, o escríbenos por <a href="https://wa.me/50432694720">WhatsApp 3269-4720</a>.</p></noscript>
+
 <main id="contenido">
-<section class="entrada" id="inicio" aria-labelledby="titulo-espejo">
-  <div class="atril">
-    <div class="espejo">
-      <p class="bienvenidos" aria-hidden="true">Bienvenidos a</p>
-      <h1 id="titulo-espejo">
-        <span class="sr">S&amp;U Eventos: todo para </span><span class="evento" id="evento-texto" aria-live="polite">tus 15 años</span>
-      </h1>
-      <p class="firma">Todo para tus eventos</p>
+
+<!-- ================= INICIO ================= -->
+<section class="panel inicio" id="inicio" data-panel data-titulo="Todo para tus eventos" aria-labelledby="t-inicio">
+  <div class="portada">
+    <div class="portada-texto">
+      <h1 id="t-inicio" tabindex="-1"><span class="cursiva">Todo</span> para tus eventos</h1>
+      <p class="lead">Mobiliario, decoración, banquetes, postres y cámara 360 en Tegucigalpa. Un solo equipo pone todo tu evento, de la primera silla al último video.</p>
+      <div class="acciones">
+        <a class="boton" href="#crea-tu-evento">Crea tu evento</a>
+        <a class="boton secundario" href="#galeria">Ver nuestros eventos</a>
+      </div>
     </div>
-    <form class="elegir" id="form-evento" aria-describedby="ayuda-evento">
-      <fieldset>
-        <legend>¿Qué celebras?</legend>
-        <p id="ayuda-evento" class="ayuda">Elige tu evento y te armamos el mensaje para WhatsApp.</p>
-        <div class="vinilos">
-          <label><input type="radio" name="evento" value="15" checked><span>15 años</span></label>
-          <label><input type="radio" name="evento" value="boda"><span>Boda</span></label>
-          <label><input type="radio" name="evento" value="cumple"><span>Cumpleaños</span></label>
-          <label><input type="radio" name="evento" value="baby"><span>Baby shower</span></label>
-          <label><input type="radio" name="evento" value="grad"><span>Graduación</span></label>
-          <label><input type="radio" name="evento" value="empresa"><span>Empresa</span></label>
-        </div>
-      </fieldset>
-    </form>
-    <div class="repisa">
-      <a class="boton-wa" id="wa-principal" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20para%20mi%20evento." rel="noopener" target="_blank">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-        Cotiza por WhatsApp
-      </a>
-      <p class="resumen" id="resumen">Mensaje: 15 años.</p>
+    <div class="arco-marco">
+      <div class="arco">
+        <img class="activa" src="img/15anos-trono-dorado-800.webp" alt="Trono dorado con número 15 y fondo rojo" width="800" height="800" fetchpriority="high">
+        <img src="img/boda-mesa-montada-800.webp" alt="Mesa montada con sillas doradas y centro de mesa" width="800" height="800" loading="lazy" decoding="async">
+        <img src="img/mesa-postres-elegante-800.webp" alt="Mesa de postres con pastel azul y velas" width="800" height="800" loading="lazy" decoding="async">
+        <img src="img/camara360-luces-800.webp" alt="Plataforma de la cámara 360 iluminada" width="800" height="800" loading="lazy" decoding="async">
+        <img src="img/centro-mesa-dorado-800.webp" alt="Centro de mesa alto dorado con flores" width="800" height="800" loading="lazy" decoding="async">
+      </div>
+      <button class="pausa" id="pausa" type="button" aria-pressed="false" aria-label="Pausar fotos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="icono-pausa" d="M9 6.5v11M15 6.5v11"/><path class="icono-play" d="M8.5 6l10 6-10 6z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="contenedor celebras">
+    <h2>¿Qué celebras?</h2>
+    <p class="nota">Elige tu evento y empieza a armarlo.</p>
+    <ul class="chips-evento">
+      <li><a href="#crea-tu-evento" data-evento="15"><img src="img/15anos-trono-dorado-440.webp" alt="" width="44" height="44" loading="lazy">15 años</a></li>
+      <li><a href="#crea-tu-evento" data-evento="boda"><img src="img/boda-mesa-montada-440.webp" alt="" width="44" height="44" loading="lazy">Boda</a></li>
+      <li><a href="#crea-tu-evento" data-evento="cumple"><img src="img/cumple-backdrop-dorado-440.webp" alt="" width="44" height="44" loading="lazy">Cumpleaños</a></li>
+      <li><a href="#crea-tu-evento" data-evento="baby"><img src="img/babyshower-arco-rosa-440.webp" alt="" width="44" height="44" loading="lazy">Baby shower</a></li>
+      <li><a href="#crea-tu-evento" data-evento="grad"><img src="img/graduacion-globos-440.webp" alt="" width="44" height="44" loading="lazy">Graduación</a></li>
+      <li><a href="#crea-tu-evento" data-evento="empresa"><img src="img/navidad-empresarial-440.webp" alt="" width="44" height="44" loading="lazy">Empresa</a></li>
+    </ul>
+  </div>
+
+  <div class="contenedor facil" id="como-trabajamos">
+    <h2>Así de fácil</h2>
+    <ol class="pasos">
+      <li><strong>Crea tu evento aquí</strong><span>Eliges el tipo, la fecha y lo que necesitas.</span></li>
+      <li><strong>Lo envías por WhatsApp</strong><span>El mensaje se arma solo; tú solo tocas enviar.</span></li>
+      <li><strong>Te cotizamos</strong><span>Según tu idea, tus colores y tus invitados.</span></li>
+      <li><strong>Montamos y decoramos</strong><span>El día del evento, para que tú solo disfrutes.</span></li>
+    </ol>
+  </div>
+
+  <div class="franja">
+    <div class="contenedor franja-dentro">
+      <p class="franja-titulo">Te respondemos a cualquier hora</p>
+      <p>Nuestro asistente contesta por WhatsApp al momento. El equipo atiende de 7 a. m. a 11 p. m.</p>
+      <a class="boton claro" href="#crea-tu-evento">Empezar mi evento</a>
     </div>
   </div>
 </section>
 
-<section class="galeria" id="galeria" aria-labelledby="titulo-galeria">
-  <h2 id="titulo-galeria"><span class="cursiva">Así se ven</span> nuestros eventos</h2>
-  <p class="intro">Fotos reales de montajes de S&amp;U Eventos.</p>
+<!-- ================= SERVICIOS ================= -->
+<section class="panel" id="servicios" data-panel data-titulo="Servicios" aria-labelledby="t-servicios">
+  <header class="contenedor cabeza">
+    <h1 id="t-servicios" tabindex="-1"><span class="cursiva">Nuestros</span> servicios</h1>
+    <p>Pide solo lo que necesitas o el evento completo. Toca un servicio para sumarlo a tu evento.</p>
+  </header>
 
-  <h3 id="g-15">15 años</h3>
-  <ul class="tira" tabindex="0" aria-labelledby="g-15">
-    <li><img src="img/15anos-trono-dorado-440.webp" srcset="img/15anos-trono-dorado-440.webp 440w, img/15anos-trono-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Trono dorado con número 15 y fondo rojo" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-arco-rosa-440.webp" srcset="img/15anos-arco-rosa-440.webp 440w, img/15anos-arco-rosa-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arco rosa con globos y número 15" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-decoracion-verde-440.webp" srcset="img/15anos-decoracion-verde-440.webp 440w, img/15anos-decoracion-verde-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Decoración de 15 años en verde con alfombra roja" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-escenario-luces-440.webp" srcset="img/15anos-escenario-luces-440.webp 440w, img/15anos-escenario-luces-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Escenario de 15 años con pista iluminada" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-trono-led-440.webp" srcset="img/15anos-trono-led-440.webp 440w, img/15anos-trono-led-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Trono con número 15 iluminado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-trono-rosa-440.webp" srcset="img/15anos-trono-rosa-440.webp 440w, img/15anos-trono-rosa-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Trono rosa para quinceañera" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-alfombra-trono-440.webp" srcset="img/15anos-alfombra-trono-440.webp 440w, img/15anos-alfombra-trono-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Pasillo con alfombra roja hacia el trono de 15 años" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-numero-morado-440.webp" srcset="img/15anos-numero-morado-440.webp 440w, img/15anos-numero-morado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Número 15 con luces moradas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/15anos-numero-led-verde-440.webp" srcset="img/15anos-numero-led-verde-440.webp 440w, img/15anos-numero-led-verde-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Número 15 iluminado en verde" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
+  <article class="contenedor grupo">
+    <div class="grupo-fotos">
+      <img class="grande" src="img/15anos-arco-rosa-800.webp" alt="Arco rosa con globos y número 15" width="800" height="800" loading="lazy" decoding="async">
+      <img class="chica" src="img/sofa-luis-xv-440.webp" alt="Sofá estilo Luis XV blanco y dorado" width="440" height="440" loading="lazy" decoding="async">
+    </div>
+    <div class="grupo-texto">
+      <h2>Decoración y mobiliario</h2>
+      <p>Arcos de globos, telas y flores, fondos temáticos, tronos, sofás Luis XV y el montaje completo de mesas y sillas.</p>
+      <div class="agregables" role="group" aria-label="Sumar a tu evento: decoración y mobiliario">
+        <button type="button" class="agregar" data-servicio="decoración" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Decoración</button>
+        <button type="button" class="agregar" data-servicio="mobiliario" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Mobiliario</button>
+        <button type="button" class="agregar" data-servicio="centros de mesa" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Centros de mesa</button>
+        <button type="button" class="agregar" data-servicio="números iluminados o espejo de bienvenida" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Números y espejo led</button>
+        <button type="button" class="agregar" data-servicio="cofre para regalos" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Cofre para regalos</button>
+        <button type="button" class="agregar" data-servicio="bases para pastel" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Bases para pastel</button>
+      </div>
+    </div>
+  </article>
 
-  <h3 id="g-bodas">Bodas y salones</h3>
-  <ul class="tira" tabindex="0" aria-labelledby="g-bodas">
-    <li><img src="img/boda-mesa-montada-440.webp" srcset="img/boda-mesa-montada-440.webp 440w, img/boda-mesa-montada-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Mesa montada con sillas doradas y centro de mesa" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/boda-salon-440.webp" srcset="img/boda-salon-440.webp 440w, img/boda-salon-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Salón decorado para boda" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/salon-mesas-negras-doradas-440.webp" srcset="img/salon-mesas-negras-doradas-440.webp 440w, img/salon-mesas-negras-doradas-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Mesas negras con sillas doradas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/boda-sillas-tiffany-440.webp" srcset="img/boda-sillas-tiffany-440.webp 440w, img/boda-sillas-tiffany-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Mesas redondas con sillas tiffany al aire libre" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/mesas-azul-rey-440.webp" srcset="img/mesas-azul-rey-440.webp 440w, img/mesas-azul-rey-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Mesas con manteles azul rey" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/salon-mesas-blancas-440.webp" srcset="img/salon-mesas-blancas-440.webp 440w, img/salon-mesas-blancas-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Salón con mesas blancas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/salon-sillas-doradas-440.webp" srcset="img/salon-sillas-doradas-440.webp 440w, img/salon-sillas-doradas-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Salón con mesas y sillas doradas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/salon-mesas-montaje-440.webp" srcset="img/salon-mesas-montaje-440.webp 440w, img/salon-mesas-montaje-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Montaje de mesas en salón" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/montaje-exterior-440.webp" srcset="img/montaje-exterior-440.webp 440w, img/montaje-exterior-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Montaje de mesas al aire libre de noche" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
+  <article class="contenedor grupo invertido">
+    <div class="grupo-fotos">
+      <img class="grande" src="img/candy-bar-colores-800.webp" alt="Candy bar de colores con fuente de chocolate" width="800" height="800" loading="lazy" decoding="async">
+      <img class="chica" src="img/bocadillos-cajas-440.webp" alt="Bocadillos dulces y salados en cajas" width="440" height="440" loading="lazy" decoding="async">
+    </div>
+    <div class="grupo-texto">
+      <h2>Banquetes y postres</h2>
+      <p>Banquete para todo tipo de evento, meseros, bocadillos dulces y salados, pasteles para toda ocasión, mesa de postres y candy bar con fuente de chocolate.</p>
+      <div class="agregables" role="group" aria-label="Sumar a tu evento: banquetes y postres">
+        <button type="button" class="agregar" data-servicio="banquete" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Banquete</button>
+        <button type="button" class="agregar" data-servicio="meseros" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Meseros</button>
+        <button type="button" class="agregar" data-servicio="bocadillos" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Bocadillos</button>
+        <button type="button" class="agregar" data-servicio="pastel" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Pastel</button>
+        <button type="button" class="agregar" data-servicio="mesa de postres con candy bar" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Postres y candy bar</button>
+      </div>
+    </div>
+  </article>
 
-  <h3 id="g-deco">Cumpleaños, baby shower, graduaciones y empresas</h3>
-  <ul class="tira" tabindex="0" aria-labelledby="g-deco">
-    <li><img src="img/babyshower-arco-rosa-440.webp" srcset="img/babyshower-arco-rosa-440.webp 440w, img/babyshower-arco-rosa-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arco de globos rosa con peluches para baby shower" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/cumple-backdrop-dorado-440.webp" srcset="img/cumple-backdrop-dorado-440.webp 440w, img/cumple-backdrop-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Fondo dorado con globos negro y dorado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/sofa-globos-verde-dorado-440.webp" srcset="img/sofa-globos-verde-dorado-440.webp 440w, img/sofa-globos-verde-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Sofá blanco con globos verde y dorado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/graduacion-globos-440.webp" srcset="img/graduacion-globos-440.webp 440w, img/graduacion-globos-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arco de globos negro y dorado para graduación" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/globos-azul-dorado-440.webp" srcset="img/globos-azul-dorado-440.webp 440w, img/globos-azul-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Trono blanco con globos azul y dorado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/arco-globos-negro-dorado-440.webp" srcset="img/arco-globos-negro-dorado-440.webp 440w, img/arco-globos-negro-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arco de globos negro y dorado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/navidad-empresarial-440.webp" srcset="img/navidad-empresarial-440.webp 440w, img/navidad-empresarial-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Decoración navideña para evento de empresa" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/pared-follaje-cortinas-440.webp" srcset="img/pared-follaje-cortinas-440.webp 440w, img/pared-follaje-cortinas-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Pared de follaje con cortinas blancas" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
-
-  <h3 id="g-detalles">Mobiliario, flores y detalles</h3>
-  <ul class="tira" tabindex="0" aria-labelledby="g-detalles">
-    <li><img src="img/sofa-luis-xv-440.webp" srcset="img/sofa-luis-xv-440.webp 440w, img/sofa-luis-xv-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Sofá estilo Luis XV blanco y dorado" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/sofa-blanco-corazon-440.webp" srcset="img/sofa-blanco-corazon-440.webp 440w, img/sofa-blanco-corazon-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Sofá blanco con fondo de corazón" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/centro-mesa-dorado-440.webp" srcset="img/centro-mesa-dorado-440.webp 440w, img/centro-mesa-dorado-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Centro de mesa alto dorado con flores" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/centros-mesa-altos-440.webp" srcset="img/centros-mesa-altos-440.webp 440w, img/centros-mesa-altos-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Centros de mesa altos en salón" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/centros-velas-flotantes-440.webp" srcset="img/centros-velas-flotantes-440.webp 440w, img/centros-velas-flotantes-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Centros de mesa con velas flotantes" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/flores-naranja-rosa-440.webp" srcset="img/flores-naranja-rosa-440.webp 440w, img/flores-naranja-rosa-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arreglo de flores naturales naranja y rosa" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/flores-azul-blanco-440.webp" srcset="img/flores-azul-blanco-440.webp 440w, img/flores-azul-blanco-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Arreglo de flores azul y blanco" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/flores-centro-mesa-440.webp" srcset="img/flores-centro-mesa-440.webp 440w, img/flores-centro-mesa-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Centro de mesa con flores blancas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/bases-pastel-espejo-440.webp" srcset="img/bases-pastel-espejo-440.webp 440w, img/bases-pastel-espejo-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Base para pastel con letra M" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/cofre-regalos-440.webp" srcset="img/cofre-regalos-440.webp 440w, img/cofre-regalos-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Cofre rosa para regalos en efectivo" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/detalle-jaula-dorada-440.webp" srcset="img/detalle-jaula-dorada-440.webp 440w, img/detalle-jaula-dorada-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Jaula decorativa dorada con vela" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
-
-  <h3 id="g-comida">Banquetes, bocadillos y postres</h3>
-  <ul class="tira" tabindex="0" aria-labelledby="g-comida">
-    <li><img src="img/mesa-postres-elegante-440.webp" srcset="img/mesa-postres-elegante-440.webp 440w, img/mesa-postres-elegante-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Mesa de postres con pastel azul y velas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/fuente-chocolate-440.webp" srcset="img/fuente-chocolate-440.webp 440w, img/fuente-chocolate-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Fuente de chocolate" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/candy-bar-colores-440.webp" srcset="img/candy-bar-colores-440.webp 440w, img/candy-bar-colores-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Candy bar de colores con fuente de chocolate" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/pastel-flores-440.webp" srcset="img/pastel-flores-440.webp 440w, img/pastel-flores-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Pastel decorado con flores" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/banquete-platos-440.webp" srcset="img/banquete-platos-440.webp 440w, img/banquete-platos-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Platos servidos de banquete" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/bocadillos-cajas-440.webp" srcset="img/bocadillos-cajas-440.webp 440w, img/bocadillos-cajas-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Bocadillos dulces y salados en cajas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/pastel-bases-440.webp" srcset="img/pastel-bases-440.webp 440w, img/pastel-bases-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Pastel rosa sobre bases decorativas" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/pastel-boda-440.webp" srcset="img/pastel-boda-440.webp 440w, img/pastel-boda-800.webp 800w" sizes="(min-width: 900px) 25vw, 72vw" alt="Pastel de boda con flores" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
-</section>
-
-<section class="lista" id="lista" aria-labelledby="titulo-lista">
-  <div class="letrero">
-    <h2 id="titulo-lista"><span class="cursiva">Arma tu</span> lista</h2>
-    <p class="intro">Ponemos todo el evento: mobiliario, decoración, comida y diversión. Marca lo que necesitas y se suma a tu mensaje de WhatsApp.</p>
-    <form id="form-lista">
-      <fieldset>
-        <legend class="sr">Servicios que necesitas</legend>
-        <ul class="menu">
-          <li><label><input type="checkbox" name="servicio" value="decoración"><span class="nombre">Decoración</span><span class="detalle">Globos, telas y flores, arcos, fondos y temáticas a tu gusto.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="mobiliario"><span class="nombre">Mobiliario</span><span class="detalle">Mesas, sillas, sofás Luis XV y tronos.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="centros de mesa"><span class="nombre">Centros de mesa</span><span class="detalle">Floreros altos, arreglos naturales y velas.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="banquete"><span class="nombre">Banquetes</span><span class="detalle">Servicio de banquete para todo tipo de eventos.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="meseros"><span class="nombre">Meseros</span><span class="detalle">Atención a tus invitados durante el evento.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="bocadillos"><span class="nombre">Bocadillos</span><span class="detalle">Menú variado de bocadillos dulces y salados.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="pastel"><span class="nombre">Pasteles</span><span class="detalle">Para toda ocasión.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="mesa de postres con candy bar"><span class="nombre">Mesa de postres y candy bar</span><span class="detalle">Con fuente de chocolate.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="bases para pastel"><span class="nombre">Bases para pastel y postres</span><span class="detalle">En dorado y plateado. Resérvalas con anticipación.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="cámara 360"><span class="nombre">Cámara 360</span><span class="detalle">Videos ilimitados con marco personalizado.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="números iluminados o espejo de bienvenida"><span class="nombre">Números iluminados y espejo de bienvenida</span><span class="detalle">Número 15 con luces y espejo personalizado con luz led.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="cofre para regalos"><span class="nombre">Cofre para regalos</span><span class="detalle">Para los regalos en efectivo.</span></label></li>
-          <li><label><input type="checkbox" name="servicio" value="animación"><span class="nombre">Animación</span><span class="detalle">Animación para tu evento.</span></label></li>
+  <article class="grupo-360" id="camara-360">
+    <div class="contenedor grupo">
+      <div class="grupo-fotos">
+        <img class="grande" src="img/camara360-plataforma-logo-800.webp" alt="Plataforma 360 con el logo de S&amp;U Eventos" width="800" height="800" loading="lazy" decoding="async">
+        <img class="chica" src="img/camara360-accesorios-440.webp" alt="Accesorios divertidos para la cámara 360" width="440" height="440" loading="lazy" decoding="async">
+      </div>
+      <div class="grupo-texto">
+        <h2>Cámara 360</h2>
+        <p>Tus invitados suben a la plataforma, la cámara gira y se llevan un video de recuerdo.</p>
+        <ul class="puntos">
+          <li>Videos ilimitados</li>
+          <li>Marco personalizado y música de tu elección</li>
+          <li>Videos al instante y un link con todos</li>
+          <li>Accesorios divertidos y alas iluminadas</li>
         </ul>
-      </fieldset>
-    </form>
-    <div class="cierre-lista">
-      <p class="contador" id="contador" aria-live="polite">Aún no marcas nada: te cotizamos el evento completo.</p>
-      <a class="boton-wa" id="wa-lista" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20para%20mi%20evento." rel="noopener" target="_blank">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-        Enviar mi lista por WhatsApp
-      </a>
+        <div class="agregables" role="group" aria-label="Sumar a tu evento: diversión">
+          <button type="button" class="agregar" data-servicio="cámara 360" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Cámara 360</button>
+          <button type="button" class="agregar" data-servicio="animación" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Animación</button>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="contenedor paquete" id="paquete-quinceanera">
+    <img src="img/15anos-trono-led-800.webp" alt="Trono con número 15 iluminado" width="800" height="800" loading="lazy" decoding="async">
+    <div class="paquete-texto">
+      <h2><span class="cursiva">Paquete</span> quinceañera</h2>
+      <p>Incluye, en alquiler:</p>
+      <ul class="incluye">
+        <li>Número 15 iluminado</li>
+        <li>Silla de quinceañera (trono)</li>
+        <li>Bases para pastel</li>
+        <li>Floreros para centros de mesa</li>
+        <li>Cofre para regalos</li>
+        <li>Torre Eiffel decorativa</li>
+      </ul>
+      <button type="button" class="agregar fuerte" data-servicio="paquete quinceañera" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mas" d="M12 6v12M6 12h12"/><path class="ok" d="M5.5 12.5l4 4 9-9"/></svg>Sumar el paquete</button>
+    </div>
+  </article>
+
+  <div class="contenedor seguir">
+    <p>¿Listo? Revisa lo que sumaste y envíalo.</p>
+    <a class="boton" href="#crea-tu-evento">Ver mi evento <span class="contador" hidden></span></a>
+  </div>
+</section>
+
+<!-- ================= GALERÍA ================= -->
+<section class="panel" id="galeria" data-panel data-titulo="Galería" aria-labelledby="t-galeria">
+  <header class="contenedor cabeza">
+    <h1 id="t-galeria" tabindex="-1"><span class="cursiva">Así se ven</span> nuestros eventos</h1>
+    <p>Fotos reales de montajes de S&amp;U Eventos. Elige un tipo de evento y toca una foto para verla grande.</p>
+  </header>
+  <div class="contenedor">
+    <div class="filtros" role="group" aria-label="Tipo de evento">
+      <button type="button" data-filtro="15" aria-pressed="true">15 años</button>
+      <button type="button" data-filtro="bodas" aria-pressed="false">Bodas y salones</button>
+      <button type="button" data-filtro="fiestas" aria-pressed="false">Fiestas y empresas</button>
+      <button type="button" data-filtro="detalles" aria-pressed="false">Mobiliario y flores</button>
+      <button type="button" data-filtro="comida" aria-pressed="false">Comida y postres</button>
+      <button type="button" data-filtro="360" aria-pressed="false">Cámara 360</button>
+    </div>
+    <p class="cuenta" id="cuenta-fotos" aria-live="polite"></p>
+    <ul class="rejilla" id="rejilla"></ul>
+  </div>
+</section>
+
+<!-- ================= CREA TU EVENTO ================= -->
+<section class="panel crea" id="crea-tu-evento" data-panel data-titulo="Crea tu evento" aria-labelledby="t-crea">
+  <header class="contenedor cabeza">
+    <h1 id="t-crea" tabindex="-1"><span class="cursiva">Crea</span> tu evento</h1>
+    <p>En cuatro pasos armas tu pedido y lo envías por WhatsApp. Te respondemos con la cotización.</p>
+  </header>
+  <div class="contenedor">
+    <div class="asistente">
+      <ol class="progreso">
+        <li>Tu evento</li>
+        <li>Fecha y lugar</li>
+        <li>Servicios</li>
+        <li>Resumen</li>
+      </ol>
+      <div class="barra-avance" aria-hidden="true"><span></span></div>
+      <p class="paso-actual" id="paso-actual" tabindex="-1" aria-live="polite"></p>
+
+      <form id="form-crea">
+        <fieldset class="paso" data-nombre="Tu evento">
+          <legend>¿Qué vas a celebrar?</legend>
+          <div class="tipos" id="tipos"></div>
+        </fieldset>
+
+        <fieldset class="paso" data-nombre="Fecha y lugar" hidden>
+          <legend>¿Cuándo y dónde?</legend>
+          <p class="ayuda">Si aún no lo sabes, déjalo en blanco y lo vemos por WhatsApp.</p>
+          <div class="campos">
+            <label class="campo"><span>Fecha del evento</span><input type="date" name="fecha"></label>
+            <label class="campo"><span>Número de invitados</span><input type="number" name="invitados" min="1" max="3000" step="1" inputmode="numeric" placeholder="Ej.: 120"></label>
+            <label class="campo ancho"><span>Lugar</span><input type="text" name="lugar" maxlength="150" placeholder="Ej.: salón, hotel o casa en Tegucigalpa" autocomplete="off"></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="paso" data-nombre="Servicios" hidden>
+          <legend>¿Qué necesitas?</legend>
+          <p class="ayuda">Marca lo que te interese. Si no sabes, sigue y te asesoramos.</p>
+          <div class="tiles" id="tiles"></div>
+          <label class="campo ancho"><span>Algo más que debamos saber (opcional)</span><textarea name="comentario" rows="3" maxlength="300" placeholder="Ej.: colores rosa y dorado, temática de princesa"></textarea></label>
+        </fieldset>
+
+        <fieldset class="paso" data-nombre="Resumen" hidden>
+          <legend>Revisa tu evento</legend>
+          <dl class="resumen">
+            <div><dt>Evento</dt><dd><span id="r-evento"></span><button type="button" class="cambiar" data-paso-ir="1">Cambiar<span class="sr"> evento</span></button></dd></div>
+            <div><dt>Fecha</dt><dd><span id="r-fecha"></span><button type="button" class="cambiar" data-paso-ir="2">Cambiar<span class="sr"> fecha</span></button></dd></div>
+            <div><dt>Invitados</dt><dd><span id="r-invitados"></span><button type="button" class="cambiar" data-paso-ir="2">Cambiar<span class="sr"> invitados</span></button></dd></div>
+            <div><dt>Lugar</dt><dd><span id="r-lugar"></span><button type="button" class="cambiar" data-paso-ir="2">Cambiar<span class="sr"> lugar</span></button></dd></div>
+            <div><dt>Servicios</dt><dd><span id="r-servicios"></span><button type="button" class="cambiar" data-paso-ir="3">Cambiar<span class="sr"> servicios</span></button></dd></div>
+          </dl>
+          <div class="chat">
+            <p class="chat-nota">Este es el mensaje que vas a enviar:</p>
+            <p class="burbuja" id="burbuja"></p>
+          </div>
+          <a class="boton grande" id="enviar" href="https://wa.me/50432694720" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
+            Enviar por WhatsApp
+          </a>
+          <p class="ayuda centro">Se abre WhatsApp con el mensaje listo: solo toca enviar. Nuestro asistente te responde a cualquier hora y el equipo te atiende de 7 a. m. a 11 p. m.</p>
+          <button type="button" class="enlace" data-reiniciar>Empezar de nuevo</button>
+        </fieldset>
+
+        <p class="error" id="error-paso" role="alert"></p>
+        <div class="navegar">
+          <button type="button" class="boton secundario" data-mover="-1">Atrás</button>
+          <button type="button" class="boton" data-mover="1">Siguiente</button>
+        </div>
+      </form>
     </div>
   </div>
 </section>
 
-<section class="giro" id="camara-360" aria-labelledby="titulo-360">
-  <div class="giro-texto">
-    <h2 id="titulo-360"><span class="cursiva">La</span> cámara 360</h2>
-    <p class="intro">Tus invitados suben a la plataforma, gira la cámara y se llevan un video de recuerdo.</p>
-    <ul class="puntos">
-      <li>Videos ilimitados</li>
-      <li>Marco personalizado para tu evento</li>
-      <li>Música de tu elección</li>
-      <li>Videos enviados al instante</li>
-      <li>Un link con todos los videos</li>
-      <li>Accesorios divertidos y alas iluminadas</li>
-    </ul>
-    <a class="boton-wa claro" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20la%20c%C3%A1mara%20360%20para%20mi%20evento." rel="noopener" target="_blank">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-      Cotizar la cámara 360
-    </a>
+<!-- ================= CONTACTO ================= -->
+<section class="panel" id="contacto" data-panel data-titulo="Contacto y preguntas" aria-labelledby="t-contacto">
+  <header class="contenedor cabeza">
+    <h1 id="t-contacto" tabindex="-1"><span class="cursiva">Hablemos de</span> tu evento</h1>
+  </header>
+  <div class="contenedor contacto">
+    <div class="tarjeta">
+      <a class="boton grande" id="wa-general" href="https://wa.me/50432694720" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
+        WhatsApp 3269-4720
+      </a>
+      <dl class="datos">
+        <div><dt>Horario</dt><dd>Nuestro asistente responde por WhatsApp a cualquier hora. El equipo atiende de 7 a. m. a 11 p. m.</dd></div>
+        <div><dt>Teléfono</dt><dd><a href="tel:+50432694720">3269-4720</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/s_u_eventos_hn/" rel="noopener" target="_blank">@s_u_eventos_hn</a></dd></div>
+        <div><dt>Zona</dt><dd>Tegucigalpa, Honduras</dd></div>
+      </dl>
+    </div>
+    <div class="preguntas" id="preguntas">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Qué eventos atienden?</summary>
+        <p>15 años, bodas, cumpleaños, baby shower, revelación de género, graduaciones y eventos de empresa.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto cuesta?</summary>
+        <p>Depende de lo que necesites, la fecha y el número de invitados. Crea tu evento aquí, envíalo por WhatsApp y te mandamos la cotización.</p>
+      </details>
+      <details>
+        <summary>¿Puedo alquilar solo el mobiliario?</summary>
+        <p>Sí. Puedes pedir solo mobiliario, solo decoración o el evento completo con comida y cámara 360.</p>
+      </details>
+      <details>
+        <summary>¿A qué hora me responden?</summary>
+        <p>Nuestro asistente de WhatsApp contesta a cualquier hora. El equipo te atiende de 7 a. m. a 11 p. m.</p>
+      </details>
+      <details>
+        <summary>¿Cómo funciona la cámara 360?</summary>
+        <p>Los invitados se suben a la plataforma, la cámara gira a su alrededor y graba videos con tu marco y tu música. Los videos se envían al instante y al final recibes un link con todos.</p>
+      </details>
+      <details>
+        <summary>¿Hacen la comida?</summary>
+        <p>Sí: banquetes, bocadillos dulces y salados, pasteles, mesa de postres y candy bar con fuente de chocolate. También tenemos meseros.</p>
+      </details>
+      <details>
+        <summary>¿Con cuánto tiempo debo reservar?</summary>
+        <p>Mientras antes, mejor: así apartamos tu fecha y lo que necesitas.</p>
+      </details>
+    </div>
   </div>
-  <ul class="giro-fotos">
-    <li><img src="img/camara360-luces-440.webp" srcset="img/camara360-luces-440.webp 440w, img/camara360-luces-800.webp 800w" sizes="(min-width: 900px) 22vw, 46vw" alt="Plataforma de la cámara 360 iluminada" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/camara360-plataforma-logo-440.webp" srcset="img/camara360-plataforma-logo-440.webp 440w, img/camara360-plataforma-logo-800.webp 800w" sizes="(min-width: 900px) 22vw, 46vw" alt="Plataforma 360 con el logo de S&amp;U Eventos" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/camara360-terraza-440.webp" srcset="img/camara360-terraza-440.webp 440w, img/camara360-terraza-800.webp 800w" sizes="(min-width: 900px) 22vw, 46vw" alt="Cámara 360 en evento al aire libre" width="800" height="800" loading="lazy" decoding="async"></li>
-    <li><img src="img/camara360-accesorios-440.webp" srcset="img/camara360-accesorios-440.webp 440w, img/camara360-accesorios-800.webp 800w" sizes="(min-width: 900px) 22vw, 46vw" alt="Accesorios divertidos para la cámara 360" width="800" height="800" loading="lazy" decoding="async"></li>
-  </ul>
-</section>
-
-<section class="paquete" id="paquete" aria-labelledby="titulo-paquete">
-  <div class="letrero">
-    <h2 id="titulo-paquete"><span class="cursiva">Paquete</span> quinceañera</h2>
-    <p class="intro">Incluye, en alquiler:</p>
-    <ul class="menu simple">
-      <li>Número 15 iluminado</li>
-      <li>Silla de quinceañera (trono)</li>
-      <li>Bases para pastel</li>
-      <li>Floreros para centros de mesa</li>
-      <li>Cofre para regalos</li>
-      <li>Torre Eiffel decorativa</li>
-    </ul>
-    <a class="boton-wa" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20el%20paquete%20quincea%C3%B1era." rel="noopener" target="_blank">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-      Cotizar el paquete
-    </a>
-  </div>
-</section>
-
-<section class="pasos" id="como-trabajamos" aria-labelledby="titulo-pasos">
-  <h2 id="titulo-pasos"><span class="cursiva">Cómo</span> trabajamos</h2>
-  <ol>
-    <li><p><strong>Escríbenos por WhatsApp</strong> con la fecha, el tipo de evento y lo que necesitas.</p></li>
-    <li><p><strong>Te cotizamos</strong> según tu idea, tus colores y el número de invitados.</p></li>
-    <li><p><strong>Reservas tu fecha</strong> con anticipación.</p></li>
-    <li><p><strong>Montamos y decoramos</strong> el día del evento para que tú solo disfrutes.</p></li>
-  </ol>
-</section>
-
-<section class="preguntas" id="preguntas" aria-labelledby="titulo-preguntas">
-  <h2 id="titulo-preguntas"><span class="cursiva">Preguntas</span> frecuentes</h2>
-  <details>
-    <summary>¿Qué eventos atienden?</summary>
-    <p>15 años, bodas, cumpleaños, baby shower, revelación de género, graduaciones y eventos de empresa.</p>
-  </details>
-  <details>
-    <summary>¿Cuánto cuesta?</summary>
-    <p>Depende de lo que necesites, la fecha y el número de invitados. Escríbenos por WhatsApp y te mandamos la cotización.</p>
-  </details>
-  <details>
-    <summary>¿Puedo alquilar solo el mobiliario?</summary>
-    <p>Sí. Puedes pedir solo mobiliario, solo decoración o el evento completo con comida y cámara 360.</p>
-  </details>
-  <details>
-    <summary>¿Cómo funciona la cámara 360?</summary>
-    <p>Los invitados se suben a la plataforma, la cámara gira a su alrededor y graba videos con tu marco y tu música. Los videos se envían al instante y al final recibes un link con todos.</p>
-  </details>
-  <details>
-    <summary>¿Hacen la comida?</summary>
-    <p>Sí: banquetes, bocadillos dulces y salados, pasteles, mesa de postres y candy bar con fuente de chocolate. También tenemos meseros.</p>
-  </details>
-  <details>
-    <summary>¿Con cuánto tiempo debo reservar?</summary>
-    <p>Mientras antes, mejor: así apartamos tu fecha y lo que necesitas.</p>
-  </details>
-</section>
-
-<section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
-  <h2 id="titulo-contacto"><span class="cursiva">Hablemos de</span> tu evento</h2>
-  <a class="boton-wa grande" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20para%20mi%20evento." rel="noopener" target="_blank">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-    WhatsApp 3269-4720
-  </a>
-  <ul class="datos">
-    <li>Teléfono: <a href="tel:+50432694720">3269-4720</a></li>
-    <li>Instagram: <a href="https://www.instagram.com/s_u_eventos_hn/" rel="noopener" target="_blank">@s_u_eventos_hn</a></li>
-    <li>Tegucigalpa, Honduras</li>
-  </ul>
 </section>
 </main>
 
 <footer class="pie">
-  <p>© 2026 S&amp;U Eventos · Todo para tus eventos</p>
+  <p>© 2026 S&amp;U Eventos · Todo para tus eventos · Tegucigalpa</p>
 </footer>
 
-<a class="flotante" id="wa-flotante" href="https://wa.me/50432694720?text=Hola%20S%26U%20Eventos%2C%20quiero%20cotizar%20para%20mi%20evento." rel="noopener" target="_blank" aria-label="Cotiza por WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z"/><path class="trazo" d="M9 9.2c.3 2.4 2.4 4.6 5 5.2l1.2-1.1-1.8-.9-.8.7c-1-.5-1.9-1.4-2.3-2.4l.7-.8-.8-1.8z"/></svg>
-</a>
+<dialog class="visor" id="visor" aria-label="Foto ampliada">
+  <figure>
+    <img id="visor-img" src="data:," alt="">
+    <figcaption><span id="visor-texto"></span> <span class="visor-num" id="visor-num"></span></figcaption>
+  </figure>
+  <button type="button" class="visor-boton ant" id="visor-ant" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg></button>
+  <button type="button" class="visor-boton sig" id="visor-sig" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></button>
+  <button type="button" class="visor-boton cerrar" id="visor-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
+
+<button class="bot-abrir" id="bot-abrir" type="button" aria-expanded="false" aria-controls="bot">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H8.5z"/><path d="M9 9.5h6M9 12.5h4"/></svg>
+  <span>¿Te ayudo?</span>
+</button>
+<section class="bot" id="bot" role="dialog" aria-labelledby="bot-titulo" hidden>
+  <div class="bot-cabeza">
+    <img src="img/icono-192.png" alt="" width="40" height="40">
+    <div>
+      <h2 id="bot-titulo">Asistente de S&amp;U</h2>
+      <p id="bot-estado">Te muestra la página y te pasa con el equipo</p>
+    </div>
+    <button type="button" class="bot-cerrar" id="bot-cerrar" aria-label="Cerrar el chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="bot-lista" id="bot-lista" role="log" aria-live="polite" aria-label="Conversación"></div>
+  <div class="bot-atajos" id="bot-atajos" role="group" aria-label="Sugerencias"></div>
+  <form class="bot-form" id="bot-form" hidden>
+    <label class="sr" for="bot-texto">Escribe tu mensaje</label>
+    <input id="bot-texto" name="texto" type="text" maxlength="1000" autocomplete="off" placeholder="Escribe tu pregunta">
+    <button type="submit" aria-label="Enviar mensaje"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h13M12.5 6l6 6-6 6"/></svg></button>
+  </form>
+</section>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
 
 <script src="app.js" defer></script>
 </body>
